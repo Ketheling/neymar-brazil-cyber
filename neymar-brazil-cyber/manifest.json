@@ -1,0 +1,1 @@
+{"name": "NJR 10 — O Pai Tá On!", "short_name": "NJR 10", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#07110b", "theme_color": "#07110b", "icons": [{"src": "assets/icon192.png", "sizes": "192x192", "type": "image/png"}, {"src": "assets/icon512.png", "sizes": "512x512", "type": "image/png"}]}
